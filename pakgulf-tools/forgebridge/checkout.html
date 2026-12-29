@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certificate Issuance Checkout</title>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<style>
+body{font-family:Arial,sans-serif;background:#f6f7f9;margin:0;padding:40px 16px;color:#17202a}
+main{max-width:520px;margin:auto;background:#fff;border:1px solid #dfe3e8;border-radius:12px;padding:32px}
+h1{margin-top:0}.price{font-size:28px;font-weight:700}
+button{background:#0b5fff;color:#fff;border:0;border-radius:8px;padding:14px 22px;font-size:17px;cursor:pointer;width:100%}
+button:hover{background:#0849c4}#details{color:#52606d;word-break:break-word}
+</style>
+</head>
+<body>
+<main>
+<h1>Certificate Issuance</h1>
+<p class="price">USD 9.99</p>
+<p id="details"></p>
+<button id="pay" type="button">Pay USD 9.99</button>
+</main>
+<script>
+const params=new URLSearchParams(window.location.search);
+const cert=params.get('cert')||params.get('certificate')||'';
+const email=params.get('email')||'';
+const details=[];
+if(cert)details.push('Certificate: '+cert);
+if(email)details.push('Email: '+email);
+document.getElementById('details').textContent=details.join(' | ');
+Paddle.Initialize({token:'live_36aebebf4d02f6d8a7f8e04a599'});
+document.getElementById('pay').addEventListener('click',function(){
+const checkout={items:[{priceId:'pri_01mb1c06a9mzt2ef8fyggxrvp2',quantity:1}],customData:{cert:cert,certificate:cert,email:email}};
+if(email)checkout.customer={email:email};
+Paddle.Checkout.open(checkout);
+});
+</script>
+</body>
+</html>
