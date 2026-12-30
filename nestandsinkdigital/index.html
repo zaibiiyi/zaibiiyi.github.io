@@ -124,8 +124,18 @@ footer a{color:#fff}
 <p class="price">$4.99 <small>launch price</small></p>
 <p>Run a mower, chainsaw, generator and snow-blower repair shop from one spreadsheet — no monthly software fee. Job cards with automatic labour, parts, tax, deposit and balance; customers &amp; equipment history; parts inventory with LOW STOCK flags; printable invoice; seasonal reminder planner for spring tune-ups and pre-season services.</p>
 <ul><li>8 sheets: Start Here, Dashboard, Price List, Job Cards (200 jobs), Customers &amp; Equipment, Parts Inventory, Seasonal Reminders, Invoice</li><li>Excel .xlsx — upload to Google Drive to use in Google Sheets</li><li>8-page Quick-Start Guide PDF included</li><li>Sample jobs included so every formula is visible; delete and start your own</li><li>For use in your own repair business; do not resell or share the blank files</li><li>Created with AI assistance and checked with sample jobs; record-keeping tool, not tax/legal/safety advice</li></ul>
-<button class="btn" data-paddle-buy="smallengine">Buy now — $4.99</button>
-<p class="note">Secure checkout with Paddle is being connected for this new product. To reserve at the launch price today, email <a href="mailto:innervoice.daily02@gmail.com?subject=Small%20Engine%20Repair%20Shop%20Tracker%20%244.99">innervoice.daily02@gmail.com</a> and we will send the payment link. Digital download (ZIP) by email after payment — no physical item shipped.</p></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0">
+<img src="IMG7" alt="Job Cards sheet preview with sample repair jobs and automatic totals" style="width:100%;border-radius:10px;border:1px solid var(--line)">
+<img src="IMG8" alt="Dashboard sheet preview with automatic shop totals" style="width:100%;border-radius:10px;border:1px solid var(--line)">
+<img src="IMG9" alt="Parts Inventory sheet preview with LOW STOCK alerts" style="width:100%;border-radius:10px;border:1px solid var(--line)">
+<img src="IMG10" alt="Printable invoice preview that fills from the Job number" style="width:100%;border-radius:10px;border:1px solid var(--line)">
+</div>
+<p><strong>Test it before you buy:</strong> download the free sample, type in the yellow cells, and watch the totals and invoice update. One minute, no email needed.</p>
+<a class="btn" id="sample-download" href="#" download="Small-Engine-Repair-Tracker-FREE-SAMPLE.xlsx" style="background:#0f4036">⬇ Download FREE SAMPLE (.xlsx)</a>
+<br>
+<button class="btn" data-paddle-buy="smallengine">Buy full version — $4.99</button>
+<div class="badges"><span>🔒 Secure checkout with Paddle</span><span class="badge">Visa</span><span class="badge">Mastercard</span><span class="badge">PayPal</span><span class="badge">Apple Pay</span></div>
+<p class="note">Payments are processed securely by Paddle — we never see your card details. After payment, your ZIP download is sent to your email. Digital download only — no physical item shipped.</p></div>
 </div>
 </section>
 <section id="license">
@@ -177,7 +187,7 @@ let sx=null;const sl=document.getElementById('slider');
 sl.addEventListener('touchstart',e=>sx=e.touches[0].clientX);
 sl.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));sx=null});
 </script>
-<script src="img0.js"></script><script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script>
+<script src="img0.js"></script><script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script src="img7.js"></script><script src="sample.js"></script><script>
 // Paddle checkout — all three bundles live at USD 2.99
 const PADDLE_PRICES={valentine:'pri_01mb2wryaah0b7mg02r908y01y',ramadan:'pri_01mb2xa93anzdk2fwkwh3qewyj',coffee:'pri_01mb2xd0vcwfcfqfk0p3r71p5x',smallengine:'pri_01mb4b5hh944zep35fe96jqkat'};
 let paddleReady=false;
