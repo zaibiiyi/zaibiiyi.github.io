@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NestAndSinkDigital — Cute PNG Clipart Bundles for Crafters</title>
+<title>NestAndSinkDigital — PNG Bundles, Planners & Business Trackers</title>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<meta name="description" content="Original cute PNG clipart bundles for sublimation, stickers, mugs and shirts. Valentine Highland Cow PNG Bundle — 22 transparent designs, instant digital download.">
+<meta name="description" content="Original digital downloads: PNG design bundles, planners, wedding and social media templates, and small-business spreadsheet trackers with free samples.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--pink:#e75480;--deep:#8e2a4e;--cream:#fff8f5;--ink:#33222a;--muted:#7a5c68;--card:#fff;--line:#f3d9e2}
@@ -49,21 +49,56 @@ ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--pink);font-
 .faq p{font-family:Arial,sans-serif;font-size:.95rem;margin-top:8px}
 footer{background:var(--deep);color:#fbe9f0;text-align:center;padding:36px 20px;font-family:Arial,sans-serif;font-size:.92rem}
 footer a{color:#fff}
+
+.shopbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:18px 0}
+.tab{border:2px solid var(--pink);background:#fff;color:var(--deep);padding:9px 18px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;cursor:pointer}
+.tab.on{background:var(--pink);color:#fff}
+#search{width:min(520px,100%);padding:13px 18px;border:2px solid var(--line);border-radius:999px;font-size:1rem;display:block;margin:0 auto}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pcard img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff8f5}
+.pcard .in{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pcard h3{color:var(--deep);font-size:1.15rem;line-height:1.3}
+.cat{font-family:Arial,sans-serif;font-size:.75rem;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:var(--pink)}
+.pcard p{font-family:Arial,sans-serif;font-size:.92rem;color:#4a3640;flex:1}
+.pcard .price{font-size:1.5rem}
+.pcard .btn{margin-top:6px;text-align:center;padding:11px 16px}
+.free{background:#0f4036!important}
+.cathead{text-align:left;margin:10px 0 4px}
+.hide{display:none!important}
+.trust{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-family:Arial,sans-serif;font-size:.9rem;color:var(--muted)}
 @media(max-width:760px){.product{grid-template-columns:1fr}.hero h1{font-size:2rem}.nav{justify-content:center}}
 </style>
 </head>
 <body>
 <header><div class="nav">
 <a class="logo" href="#">NestAndSink<span>Digital</span></a>
-<nav><a class="link" href="#product">Shop</a><a class="link" href="#license">License</a><a class="link" href="#faq">FAQ</a><a class="link" href="#contact">Contact</a></nav>
+<nav><a class="link" href="#shop">Shop</a><a class="link" href="#shop" data-goto="png">PNG Bundles</a><a class="link" href="#shop" data-goto="business">Business Trackers</a><a class="link" href="#shop" data-goto="planners">Planners</a><a class="link" href="#shop" data-goto="free">Free Samples</a><a class="link" href="#faq">FAQ</a><a class="link" href="#contact">Contact</a></nav>
 </div></header>
 
 <div class="hero">
-<h1>Cute PNG clipart bundles,<br>made for crafters</h1>
-<p>Original watercolor-style designs with transparent backgrounds — ready for sublimation shirts, mugs, tumblers, stickers and cards. Instant digital download, no shipping, no waiting.</p>
-<a class="btn" href="#product">See the Valentine bundle</a>
+<h1>Digital downloads that<br>save you time</h1>
+<p>Original PNG design bundles, planners, templates and small-business spreadsheet trackers. Try a free sample first, then buy the full version — instant digital download, no shipping.</p>
+<a class="btn" href="#shop">Shop all products</a>
+<div class="trust" style="margin-top:18px"><span>🔒 Secure checkout with Paddle</span><span>⬇ Free samples on trackers & planners</span><span>✉ ZIP sent to your email</span></div>
 </div>
 
+
+<section id="shop">
+<h2>Shop by category</h2>
+<input id="search" type="search" placeholder="Search products… e.g. wedding, tracker, PNG" aria-label="Search products">
+<div class="shopbar">
+<button class="tab on" data-filter="all">All Products</button>
+<button class="tab" data-filter="png">🎨 PNG Design Bundles</button>
+<button class="tab" data-filter="business">📊 Business Trackers</button>
+<button class="tab" data-filter="planners">🗓 Planners & Templates</button>
+<button class="tab" data-filter="seasonal">🌙 Seasonal</button>
+<button class="tab" data-filter="free">⬇ Free Samples</button>
+</div>
+<p class="note" id="count" style="text-align:center"></p>
+<div class="pgrid" id="pgrid"><article class="pcard" data-cat="png seasonal" data-title="valentine highland cow png bundle"><img src="IMG0" alt="Valentine Highland Cow PNG Bundle preview"><div class="in"><span class="cat">PNG Bundle · Seasonal</span><h3>Valentine Highland Cow PNG Bundle</h3><p>22 transparent watercolor designs for shirts, mugs, stickers and cards.</p><p class="price">$2.99</p><button class="btn" data-paddle-buy="valentine">Buy — $2.99</button><a href="#product" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="png seasonal" data-title="ramadan & eid lantern png bundle"><img src="IMG4" alt="Ramadan & Eid Lantern PNG Bundle preview"><div class="in"><span class="cat">PNG Bundle · Seasonal</span><h3>Ramadan & Eid Lantern PNG Bundle</h3><p>12 lantern, crescent and Eid designs, no text.</p><p class="price">$2.99</p><button class="btn" data-paddle-buy="ramadan">Buy — $2.99</button><a href="#more-products" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="png" data-title="coffee lover png bundle"><img src="IMG5" alt="Coffee Lover PNG Bundle preview"><div class="in"><span class="cat">PNG Bundle</span><h3>Coffee Lover PNG Bundle</h3><p>12 coffee designs for mugs, tumblers and kitchen decor.</p><p class="price">$2.99</p><button class="btn" data-paddle-buy="coffee">Buy — $2.99</button><a href="#more-products" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="business free" data-title="small engine repair shop tracker"><img src="IMG6" alt="Small Engine Repair Shop Tracker preview"><div class="in"><span class="cat">Business Tracker</span><h3>Small Engine Repair Shop Tracker</h3><p>Job cards, parts inventory, invoice and reminders in Excel.</p><p class="price">$4.99</p><a class="btn free" href="#small-engine-tracker" >⬇ Free sample</a><button class="btn" data-paddle-buy="smallengine">Buy — $4.99</button><a href="#small-engine-tracker" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="business free" data-title="septic service business tracker"><img src="IMG11" alt="Septic Service Business Tracker preview"><div class="in"><span class="cat">Business Tracker</span><h3>Septic Service Business Tracker</h3><p>Jobs, properties, reminders and invoices in Excel.</p><p class="price">$4.99</p><a class="btn free" href="#septic-tracker" >⬇ Free sample</a><button class="btn" data-paddle-buy="septic">Buy — $4.99</button><a href="#septic-tracker" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="business free" data-title="pottery studio tracker"><img src="IMG16" alt="Pottery Studio Tracker preview"><div class="in"><span class="cat">Business Tracker</span><h3>Pottery Studio Tracker</h3><p>Piece pricing, clay/glaze inventory and kiln log.</p><p class="price">$4.99</p><a class="btn free" href="#pottery-tracker" >⬇ Free sample</a><button class="btn" data-paddle-buy="pottery">Buy — $4.99</button><a href="#pottery-tracker" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="business free" data-title="laundromat business tracker"><img src="IMG21" alt="Laundromat Business Tracker preview"><div class="in"><span class="cat">Business Tracker</span><h3>Laundromat Business Tracker</h3><p>Daily orders, profit, supplies and machine maintenance.</p><p class="price">$4.99</p><a class="btn free" href="#laundromat-tracker" >⬇ Free sample</a><button class="btn" data-paddle-buy="laundromat">Buy — $4.99</button><a href="#laundromat-tracker" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="planners free" data-title="adhd-friendly daily planner pack"><img src="IMG26" alt="ADHD-Friendly Daily Planner Pack preview"><div class="in"><span class="cat">Planner · New</span><h3>ADHD-Friendly Daily Planner Pack</h3><p>24-page printable planner + habit/task tracker. Low-clutter, big checkboxes.</p><p class="price">$4.99</p><a class="btn free" href="#" data-sample3="adhd" download="ADHD-Planner-FREE-SAMPLE.pdf">⬇ Free sample</a><a class="btn" href="mailto:innervoice.daily02@gmail.com?subject=Reserve%20ADHD-Friendly%20Daily%20Planner%20Pack%20$4.99" data-paddle-buy="adhd-planner">Buy — $4.99</a><a href="#adhd-planner" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="planners free seasonal" data-title="wedding budget & guest planner"><img src="IMG30" alt="Wedding Budget & Guest Planner preview"><div class="in"><span class="cat">Wedding Planner · New</span><h3>Wedding Budget & Guest Planner</h3><p>Budget, guests/RSVP, vendors, seating and checklist — Excel + 16-page printable.</p><p class="price">$4.99</p><a class="btn free" href="#" data-sample3="wedding" download="Wedding-Planner-FREE-SAMPLE.xlsx">⬇ Free sample</a><a class="btn" href="mailto:innervoice.daily02@gmail.com?subject=Reserve%20Wedding%20Budget%20&%20Guest%20Planner%20$4.99" data-paddle-buy="wedding-planner">Buy — $4.99</a><a href="#wedding-planner" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article><article class="pcard" data-cat="planners free business" data-title="social media content calendar"><img src="IMG34" alt="Social Media Content Calendar preview"><div class="in"><span class="cat">Social Templates · New</span><h3>Social Media Content Calendar</h3><p>90-day calendar, 100 hooks, hashtag sets, analytics + 12 templates.</p><p class="price">$4.99</p><a class="btn free" href="#" data-sample3="social" download="Social-Media-Content-Calendar-FREE-SAMPLE.xlsx">⬇ Free sample</a><a class="btn" href="mailto:innervoice.daily02@gmail.com?subject=Reserve%20Social%20Media%20Content%20Calendar%20$4.99" data-paddle-buy="social-calendar">Buy — $4.99</a><a href="#social-calendar" style="font-family:Arial,sans-serif;font-size:.9rem">View details ↓</a></div></article></div>
+<p class="note" id="noresult" style="text-align:center;display:none">No product matches — try another word or category.</p>
+</section>
 <section id="product">
 <h2>Valentine Highland Cow PNG Bundle</h2>
 <div class="product">
@@ -189,6 +224,39 @@ footer a{color:#fff}
 <p class="note">Payments are processed securely by Paddle — we never see your card details. After payment, your ZIP download is sent to your email. Digital download only — no physical item shipped.</p></div>
 </div>
 </section>
+
+<section id="adhd-planner"><h2>ADHD-Friendly Daily Planner Pack</h2><div class="cards"><div class="card">
+<img src="IMG26" alt="ADHD-Friendly Daily Planner Pack preview" style="width:100%;border-radius:12px">
+<h3>ADHD-Friendly Daily Planner Pack</h3><p class="price">$4.99 <small>launch price</small></p><p>A calm, low-clutter planner for brains that work differently: one clear focus per day, tiny steps, time-blocking and gentle reviews — print only the pages you need.</p><ul><li>24-page printable PDF (US Letter): daily focus, low-energy day, time-block, brain dump, habit tracker, weekly/monthly review</li><li>Excel habit & task tracker with formulas and dropdowns</li><li>Free 3-page sample PDF</li><li>Personal use, unlimited personal prints; general planning tool, not medical advice</li></ul>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0"><img src="IMG26" alt="ADHD-Friendly Daily Planner Pack preview 1" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG27" alt="ADHD-Friendly Daily Planner Pack preview 2" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG28" alt="ADHD-Friendly Daily Planner Pack preview 3" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG29" alt="ADHD-Friendly Daily Planner Pack preview 4" style="width:100%;border-radius:10px;border:1px solid var(--line)"></div>
+<p><strong>Test it before you buy:</strong> download the free sample first, no email needed.</p>
+<a class="btn free" href="#" data-sample3="adhd" download="ADHD-Planner-FREE-SAMPLE.pdf">⬇ Download FREE SAMPLE</a><br>
+<a class="btn" href="mailto:innervoice.daily02@gmail.com?subject=Reserve%20ADHD-Friendly%20Daily%20Planner%20Pack%20%244.99" data-paddle-buy="adhd">Buy full version — $4.99</a>
+<div class="badges"><span>🔒 Secure checkout with Paddle</span><span class="badge">Visa</span><span class="badge">Mastercard</span><span class="badge">PayPal</span><span class="badge">Apple Pay</span></div>
+<p class="note">After payment, your ZIP download is sent to your email. Digital download only. Created with AI assistance from our original layouts; not medical, tax or legal advice.</p>
+</div></div></section>
+
+<section id="wedding-planner"><h2>Wedding Budget & Guest Planner</h2><div class="cards"><div class="card">
+<img src="IMG30" alt="Wedding Budget & Guest Planner preview" style="width:100%;border-radius:12px">
+<h3>Wedding Budget & Guest Planner</h3><p class="price">$4.99 <small>launch price</small></p><p>Plan the whole wedding in one place: budget that totals itself, guest list with RSVP and meal counts, vendors, seating, payments, gifts and a 12-month checklist.</p><ul><li>8-sheet Excel workbook with formulas, dropdowns and sample data</li><li>16-page printable PDF planner and checklists</li><li>Free sample Excel with working budget + guest formulas</li><li>For your own wedding planning; do not resell the blank files</li></ul>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0"><img src="IMG30" alt="Wedding Budget & Guest Planner preview 1" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG31" alt="Wedding Budget & Guest Planner preview 2" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG32" alt="Wedding Budget & Guest Planner preview 3" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG33" alt="Wedding Budget & Guest Planner preview 4" style="width:100%;border-radius:10px;border:1px solid var(--line)"></div>
+<p><strong>Test it before you buy:</strong> download the free sample first, no email needed.</p>
+<a class="btn free" href="#" data-sample3="wedding" download="Wedding-Planner-FREE-SAMPLE.xlsx">⬇ Download FREE SAMPLE</a><br>
+<a class="btn" href="mailto:innervoice.daily02@gmail.com?subject=Reserve%20Wedding%20Budget%20&%20Guest%20Planner%20%244.99" data-paddle-buy="wedding">Buy full version — $4.99</a>
+<div class="badges"><span>🔒 Secure checkout with Paddle</span><span class="badge">Visa</span><span class="badge">Mastercard</span><span class="badge">PayPal</span><span class="badge">Apple Pay</span></div>
+<p class="note">After payment, your ZIP download is sent to your email. Digital download only. Created with AI assistance from our original layouts; not medical, tax or legal advice.</p>
+</div></div></section>
+
+<section id="social-calendar"><h2>Social Media Content Calendar for Small Business</h2><div class="cards"><div class="card">
+<img src="IMG34" alt="Social Media Content Calendar for Small Business preview" style="width:100%;border-radius:12px">
+<h3>Social Media Content Calendar for Small Business</h3><p class="price">$4.99 <small>launch price</small></p><p>Never stare at a blank caption again: 90 days of post prompts, 100 hooks, copy-ready hashtag sets, an analytics tracker and 12 ready templates.</p><ul><li>6-sheet Excel: 90-day calendar, hooks bank, hashtags, analytics with formulas</li><li>10-page PDF quick-start guide</li><li>12 original template PNGs (1080×1350) — recreate with your own words using the included editing note</li><li>Free sample Excel: 14 days + 20 hooks</li></ul>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0"><img src="IMG34" alt="Social Media Content Calendar for Small Business preview 1" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG35" alt="Social Media Content Calendar for Small Business preview 2" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG36" alt="Social Media Content Calendar for Small Business preview 3" style="width:100%;border-radius:10px;border:1px solid var(--line)"><img src="IMG37" alt="Social Media Content Calendar for Small Business preview 4" style="width:100%;border-radius:10px;border:1px solid var(--line)"></div>
+<p><strong>Test it before you buy:</strong> download the free sample first, no email needed.</p>
+<a class="btn free" href="#" data-sample3="social" download="Social-Media-Content-Calendar-FREE-SAMPLE.xlsx">⬇ Download FREE SAMPLE</a><br>
+<a class="btn" href="mailto:innervoice.daily02@gmail.com?subject=Reserve%20Social%20Media%20Content%20Calendar%20for%20Small%20Business%20%244.99" data-paddle-buy="social">Buy full version — $4.99</a>
+<div class="badges"><span>🔒 Secure checkout with Paddle</span><span class="badge">Visa</span><span class="badge">Mastercard</span><span class="badge">PayPal</span><span class="badge">Apple Pay</span></div>
+<p class="note">After payment, your ZIP download is sent to your email. Digital download only. Created with AI assistance from our original layouts; not medical, tax or legal advice.</p>
+</div></div></section>
 <section id="license">
 <h2>What's included &amp; license</h2>
 <div class="cards">
@@ -223,7 +291,7 @@ Email us at <a href="mailto:innervoice.daily02@gmail.com">innervoice.daily02@gma
 </section>
 
 <footer>
-<p><strong>NestAndSinkDigital</strong> · Original PNG clipart bundles for crafters</p>
+<p><strong>NestAndSinkDigital</strong> · PNG bundles · Planners · Business trackers</p>
 <p>Contact: <a href="mailto:innervoice.daily02@gmail.com">innervoice.daily02@gmail.com</a></p>
 <p>Digital downloads only — no physical products are shipped from this site.</p>
 </footer>
@@ -238,13 +306,22 @@ let sx=null;const sl=document.getElementById('slider');
 sl.addEventListener('touchstart',e=>sx=e.touches[0].clientX);
 sl.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));sx=null});
 </script>
-<script src="img0.js"></script><script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script src="img7.js"></script><script src="sample.js"></script><script src="img8.js"></script><script src="samples2.js"></script><script>
+<script src="img0.js"></script><script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="img4.js"></script><script src="img5.js"></script><script src="img6.js"></script><script src="img7.js"></script><script src="sample.js"></script><script src="img8.js"></script><script src="samples2.js"></script><script src="img9.js"></script><script src="samples3.js"></script><script>
 // Paddle checkout — all three bundles live at USD 2.99
-const PADDLE_PRICES={valentine:'pri_01mb2wryaah0b7mg02r908y01y',ramadan:'pri_01mb2xa93anzdk2fwkwh3qewyj',coffee:'pri_01mb2xd0vcwfcfqfk0p3r71p5x',smallengine:'pri_01mb4b5hh944zep35fe96jqkat',septic:'pri_01mb4efcedevnaec6s85bn7f1b',pottery:'pri_01mb4eg25xetds2570fd94gm43',laundromat:'pri_01mb4egrxqd6n0cjfx3e2z3k2q'};
+const PADDLE_PRICES={valentine:'pri_01mb2wryaah0b7mg02r908y01y',ramadan:'pri_01mb2xa93anzdk2fwkwh3qewyj',coffee:'pri_01mb2xd0vcwfcfqfk0p3r71p5x',smallengine:'pri_01mb4b5hh944zep35fe96jqkat',septic:'pri_01mb4efcedevnaec6s85bn7f1b',pottery:'pri_01mb4eg25xetds2570fd94gm43',laundromat:'pri_01mb4egrxqd6n0cjfx3e2z3k2q',adhd:'',wedding:'',social:''};
 let paddleReady=false;
 function initPaddle(){if(paddleReady||!window.Paddle)return;try{Paddle.Initialize({token:'live_1dc53ee2a06cc11791c45454de3',eventCallback:function(ev){if(ev&&ev.name==='checkout.completed'){alert('Payment received — thank you! Your ZIP download will be sent to your email shortly.');}}});paddleReady=true;}catch(e){}}
 document.querySelectorAll('[data-paddle-buy]').forEach(function(b){b.addEventListener('click',function(e){const id=PADDLE_PRICES[b.dataset.paddleBuy];if(!id)return; /* no price yet: mailto reserve link stays */ e.preventDefault();initPaddle();if(!window.Paddle){alert('Secure checkout is loading. Please try again in a few seconds.');return;}Paddle.Checkout.open({items:[{priceId:id,quantity:1}]});});});
 initPaddle();
+</script>
+
+<script>
+const tabs=document.querySelectorAll('.tab'),cards=document.querySelectorAll('.pcard'),search=document.getElementById('search');let cur='all';
+function apply(){let n=0;const q=search.value.trim().toLowerCase();cards.forEach(c=>{const ok=(cur==='all'||c.dataset.cat.split(' ').includes(cur))&&(!q||c.dataset.title.includes(q));c.classList.toggle('hide',!ok);if(ok)n++});document.getElementById('count').textContent=n+' product'+(n===1?'':'s');document.getElementById('noresult').style.display=n?'none':'block'}
+tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>x.classList.remove('on'));t.classList.add('on');cur=t.dataset.filter;apply()});
+search.addEventListener('input',apply);
+document.querySelectorAll('[data-goto]').forEach(a=>a.addEventListener('click',()=>{const f=a.dataset.goto;tabs.forEach(t=>{if(t.dataset.filter===f)t.click()})}));
+apply();
 </script>
 </body>
 </html>
